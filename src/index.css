@@ -1,0 +1,51 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+@layer base {
+  h1 { @apply text-2xl font-bold; }
+  h2 { @apply text-xl font-bold; }
+  h3 { @apply text-lg font-semibold; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply w-full py-3 rounded-xl font-semibold text-white bg-blue-900 active:scale-95 transition-transform hover:bg-blue-800;
+  }
+
+  .btn-secondary {
+    @apply w-full py-3 rounded-xl font-semibold text-blue-900 bg-gray-100 hover:bg-gray-200 transition-all border border-gray-200;
+  }
+
+  .input-field {
+    @apply w-full p-3 bg-gray-100 border-none rounded-xl focus:ring-2 focus:ring-blue-900 outline-none transition-all text-gray-800 placeholder:text-gray-500;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-5 mb-4 hover:shadow-md transition-all;
+  }
+
+  .screen-container {
+    @apply relative min-h-screen bg-gray-50 pb-24 flex flex-col;
+  }
+
+  .section-padding {
+    @apply px-4 py-4;
+  }
+}

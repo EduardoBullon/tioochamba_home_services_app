@@ -1,0 +1,96 @@
+# 🎯 PASOS ULTRA-SIMPLES PARA VERCEL
+
+## Línea de Tiempo: ~10 minutos
+
+### PASO 1: Git (1 minuto)
+```
+Descarga Git: https://git-scm.com/download/win
+Instala (Next → Next → Finish)
+```
+
+### PASO 2: GitHub (2 minutos)
+
+**En tu computadora:**
+```bash
+cd "C:\Users\EDUARDO\Downloads\stitch_t_ochamba_home_services_app"
+git init
+git add .
+git commit -m "primera version"
+```
+
+**En el navegador:**
+1. https://github.com → Sign Up (o Login)
+2. Click **"+"** en arriba a la derecha
+3. Click **"New repository"**
+4. Nombre: `tiochamba`
+5. Click **"Create repository"**
+
+GitHub te muestra comandos. En PowerShell:
+```bash
+git remote add origin https://github.com/TU_USUARIO/tiochamba.git
+git branch -M main
+git push -u origin main
+```
+
+(Cuando pida contraseña, usa un token de GitHub)
+
+### PASO 3: Vercel (2 minutos)
+
+1. https://vercel.com
+2. **Sign Up** → **Continue with GitHub**
+3. Completa perfil
+4. **Add New → Project**
+5. Selecciona repo `tiochamba`
+6. Click **Import**
+7. La configuración está automática ✓
+8. Click **Deploy**
+
+### PASO 4: Esperar (3-5 minutos)
+
+Vercel compila y despliega automáticamente.
+
+Verás: **"Deployment Successful ✓"**
+
+¡Listo! Tu URL: https://tiochamba.vercel.app
+
+---
+
+## 📌 Cheatsheet
+
+```bash
+# Clonar código
+git clone https://github.com/usuario/tiochamba.git
+
+# Actualizar después de cambios
+git add .
+git commit -m "cambios"
+git push
+
+# Test local antes de publicar
+npm run dev
+# Abre: http://localhost:5173
+```
+
+---
+
+## ✅ Versión Ultra-Rápida (si ya tienes GitHub y Git)
+
+```bash
+cd tu-carpeta
+git init
+git add .
+git commit -m "init"
+git remote add origin https://github.com/TU_USER/tiochamba.git
+git push -u origin main
+```
+
+Luego en Vercel:
+1. Connect GitHub
+2. Select repo
+3. Deploy
+
+**FIN. ¡Listo!** ✨
+
+---
+
+Para más detalles: `DEPLOYMENT_GUIDE.md`
